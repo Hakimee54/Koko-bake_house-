@@ -1826,4 +1826,14 @@ dialog.order-dialog[open]:where(:not([data-closing]))::backdrop {
   .hero-art { order: 5; }
   .hero-copy > .hero-actions { order: 6; }
   .hero-copy > .hero-highlights { order: 7; }
+
+  /* The flattened copy becomes flex items, so restore spacing explicitly
+     instead of applying the desktop column gap between every item. */
+  .hero {
+    gap: 0;
+  }
+
+  .hero-art {
+    margin-block-end: 1.75rem;
+  }
 }
